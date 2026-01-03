@@ -1,0 +1,91 @@
+/* Global styles */
+body {
+  margin: 0;
+  background: #f5f5f5;
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+}
+
+/* Board title */
+.board-title {
+  background: white;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  margin: 30px auto 10px auto;
+  font-size: 32px;
+  width: 85%;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Toolbar (Add Task button container) */
+.toolbar {
+  width: 85%;
+  margin: 10px auto 20px auto;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Add Task button */
+.add-btn {
+  background: #0a1f44; /* navy blue */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.add-btn:hover {
+  background: #132f66;
+}
+
+/* Board container */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 25px;
+  width: 85%;
+  margin: 0 auto 40px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Column styles */
+.column {
+  background: #ffffff;
+  padding: 16px;
+  min-height: 450px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.column h2 {
+  color: black;
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 22px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 8px;
+}
+
+/* Task card */
+.task {
+  background: #0a1f44; /* navy blue */
+  color: white;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: grab;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.task:active {
+  cursor: grabbing;
+}

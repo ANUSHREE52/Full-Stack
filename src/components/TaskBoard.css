@@ -1,0 +1,305 @@
+
+/* ============================= */
+/* AUTH PAGE LAYOUT */
+/* ============================= */
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(135deg, #fde68a, #fef3c7);
+}
+
+/* Main container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* ============================= */
+/* LEFT PANEL */
+/* ============================= */
+
+.auth-left {
+  flex: 1;
+  background: linear-gradient(135deg, #d69bc9, #fde68a);
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-left h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.auth-left p {
+  font-size: 16px;
+  color: #374151;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+/* ============================= */
+/* RIGHT PANEL */
+/* ============================= */
+
+.auth-right {
+  flex: 1;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+/* Login title */
+.auth-right h3 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Messages */
+.error {
+  color: #ef4444;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.success {
+  color: #22c55e;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Form */
+.auth-right form {
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs */
+.auth-right input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.auth-right input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* Button (reuses your add-btn safely) */
+.auth-right .add-btn {
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.auth-right .add-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Toggle text */
+.toggle-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.toggle-text span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+/* TaskBoard.css */
+
+/* General board styling */
+.board-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 20px 0;
+  color: #1f2937; /* Dark slate */
+  font-family: "Times New Roman", serif;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.toolbar input[type="text"],
+.toolbar input[type="date"],
+.toolbar select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db; /* light gray */
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+  font-family: "Times New Roman", serif;
+}
+
+.toolbar input[type="text"]:focus,
+.toolbar input[type="date"]:focus,
+.toolbar select:focus {
+  border-color: #3b82f6; /* blue focus */
+}
+
+.add-btn {
+  padding: 8px 16px;
+  background-color: #3b82f6; /* blue */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: "Times New Roman", serif;
+}
+
+.add-btn:hover {
+  background-color: #2563eb; /* darker blue */
+}
+
+/* Board container */
+.board {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+/* Columns */
+.column {
+  background-color: #f3f4f6; /* light gray */
+  border-radius: 10px;
+  padding: 15px;
+  width: 300px;
+  min-height: 400px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.column h2 {
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #111827; /* dark slate */
+  font-family: "Times New Roman", serif;
+}
+
+/* Tasks */
+.task {
+  background-color: white;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: grab;
+  font-family: "Times New Roman", serif;
+  color: #111827; /* dark text for visibility */
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Task header (title + due date + delete) */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.task-header span {
+  font-weight: 500;
+  font-size: 1rem;
+  color: #111827;
+}
+
+/* Due date */
+.due-date {
+  font-size: 0.85rem;
+  color: #6b7280; /* gray */
+  background-color: #e5e7eb; /* light gray badge */
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Description */
+.task-description {
+  font-size: 0.9rem;
+  color: #1f2937; /* dark gray */
+  margin-top: 4px;
+}
+
+/* Assigned user */
+.task-assigned {
+  font-size: 0.85rem;
+  color: #374151; /* darker gray */
+  margin-top: 2px;
+}
+
+/* Delete button */
+.delete-btn {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #ef4444; /* red */
+  transition: color 0.2s;
+}
+
+.delete-btn:hover {
+  color: #b91c1c; /* dark red */
+}
+
+/* Overdue task */
+.task.overdue {
+  border-left: 4px solid #ef4444; /* Red indicator */
+  background-color: #fee2e2; /* Light red */
+  color: #111827; /* dark text so it’s readable */
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    width: 90%;
+  }
+}
